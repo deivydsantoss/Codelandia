@@ -54,6 +54,8 @@ body{
     position: absolute;
 
     border-radius: 8px;
+
+    transition: all 600ms ease;
 }
 
 .front{
@@ -76,4 +78,9 @@ body{
 
 .reveal-card{
     transform: rotateY(180deg);
+}
+
+.disabled-card{
+    filter: saturate(0);
+    opacity: 0.5;
 }
