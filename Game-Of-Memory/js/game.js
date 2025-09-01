@@ -25,8 +25,10 @@ let secondCard ='';
 const checkEndGame = () => {
     const disabledCards = document.querySelectorAll('.disabled-card');
 
+    const finishGame = document.querySelector('.finish-game');
+
     if (disabledCards.length ===  18) {
-        alert('voce ganhou!');
+        finishGame.style.display = 'flex';
     }
 
 }
