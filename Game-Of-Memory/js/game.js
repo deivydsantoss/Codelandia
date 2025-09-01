@@ -27,9 +27,12 @@ const checkEndGame = () => {
 
     const finishGame = document.querySelector('.finish-game');
 
-    if (disabledCards.length ===  18) {
-        finishGame.style.display = 'flex';
-    }
+    setTimeout(()=>{
+            if (disabledCards.length ===  18) {
+                finishGame.style.display = 'flex';
+            }
+
+        }, 600);
 
 }
 
